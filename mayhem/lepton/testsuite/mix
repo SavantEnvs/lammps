@@ -1,0 +1,1 @@
+erfc(r)/r + log(1+r^2) - atan(y)*min(x,z) + max(t,q)/delta(v)

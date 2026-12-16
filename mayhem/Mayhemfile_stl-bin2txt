@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: stl-bin2txt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/stl-bin2txt/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stl_bin2txt
+    libfuzzer: true
+    timeout: 10

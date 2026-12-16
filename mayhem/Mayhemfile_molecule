@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: molecule
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/molecule/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_molecule
+    libfuzzer: true
+    timeout: 10

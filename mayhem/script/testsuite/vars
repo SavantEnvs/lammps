@@ -1,0 +1,9 @@
+units lj
+variable a equal 2.0
+variable b string "hello world"
+variable c index 1 2 3
+variable d equal v_a*(3+sqrt(16))
+variable e format d %10.4f
+print "a=${a} b=${b} c=${c} d=${d} e=${e} imm=$(v_a*2:%5.2f)"
+variable n loop 3
+print $(v_n+1)

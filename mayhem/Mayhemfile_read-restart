@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: read-restart
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/read-restart/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_read_restart
+    libfuzzer: true
+    timeout: 10

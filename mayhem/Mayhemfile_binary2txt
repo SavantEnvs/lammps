@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: binary2txt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/binary2txt/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_binary2txt
+    libfuzzer: true
+    timeout: 10

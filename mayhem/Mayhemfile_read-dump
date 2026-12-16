@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: read-dump
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/read-dump/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_read_dump
+    libfuzzer: true
+    timeout: 10

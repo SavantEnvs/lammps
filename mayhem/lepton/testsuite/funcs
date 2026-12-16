@@ -1,0 +1,1 @@
+step(2.5-r)*select(r-1, exp(-r)*sin(theta), cos(phi)+sqrt(abs(x)))

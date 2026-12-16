@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: eval
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/eval/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_eval
+    libfuzzer: true
+    timeout: 10

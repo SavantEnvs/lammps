@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: lepton
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lepton/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lepton
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/lammps
+target: stl-mesh
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/stl-mesh/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stl_mesh
+    libfuzzer: true
+    timeout: 10
